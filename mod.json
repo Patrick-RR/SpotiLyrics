@@ -1,0 +1,36 @@
+{
+    "Name": "SpotiLyrics",
+    "Description": "Spotify info and synced lyrics on your HUD.\nBased on SpotiRUI by @drachenfruchl and lrcchain by @salazzie.\nRequires drachenfruchl.tools 1.0.2+",
+    "Version": "1.0.0",
+    "LoadPriority": 69420,
+    "Scripts": [
+        {
+            "Path": "spotilyrics.nut",
+            "RunOn": "CLIENT && MP",
+            "ClientCallback": {
+                "After": "spotilyrics_Init"
+            }
+        },
+        {
+            "Path": "spotilyrics_settings.nut",
+            "RunOn": "UI",
+            "UICallback": {
+                "Before": "spotilyricsSettings_Init"
+            }
+        }
+    ],
+    "ConVars": [
+        { "Name": "SPOTIRUI_UPDATE_RATE",               "DefaultValue": "2.0",             "Flags": 16777216 },
+        { "Name": "SPOTIRUI_MAX_SONG_TITLE_LENGTH",     "DefaultValue": "30",              "Flags": 16777216 },
+        { "Name": "SPOTIRUI_MAX_ARTIST_LENGTH",         "DefaultValue": "30",              "Flags": 16777216 },
+        { "Name": "cv_spotilyrics_offset",              "DefaultValue": "0.0",             "Flags": 16777216 },
+        { "Name": "cv_lrcchain_positionX",              "DefaultValue": "0.5",             "Flags": 16777216 },
+        { "Name": "cv_lrcchain_positionY",              "DefaultValue": "0.98",            "Flags": 16777216 },
+        { "Name": "cv_lrcchain_lyricsColor",            "DefaultValue": "255 255 255",     "Flags": 16777216 },
+        { "Name": "cv_lrcchain_instrumentalColor",      "DefaultValue": "200 200 200",     "Flags": 16777216 },
+        { "Name": "cv_lrcchain_instrumentalFiller",     "DefaultValue": "*instrumental*",  "Flags": 16777216 },
+        { "Name": "cv_lrcchain_lyricsFontSize",         "DefaultValue": "30.0",            "Flags": 16777216 },
+        { "Name": "cv_lrcchain_instrumentalFontSize",   "DefaultValue": "30.0",            "Flags": 16777216 },
+        { "Name": "cv_lrcchain_lineSyncBuffer",         "DefaultValue": "0.5",             "Flags": 16777216 }
+    ]
+}
